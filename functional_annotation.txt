@@ -1,0 +1,12 @@
+Functional Annotation:
+
+BLASTp analysis of the unknown protein sequence revealed significant similarity
+to mobilization proteins from multiple bacterial species, particularly from
+Staphylococcus spp. The top BLAST hits showed greater than 90% sequence identity,
+100% query coverage, and extremely low E-values (< 1e-130), indicating strong
+evolutionary conservation.
+
+Based on homology, the protein is predicted to function as a mobilization-related
+protein, potentially involved in plasmid-associated DNA transfer or nucleic acid
+binding processes. This functional prediction is derived from computational
+analysis and has not been experimentally validated.
